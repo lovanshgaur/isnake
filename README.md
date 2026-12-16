@@ -1,5 +1,7 @@
-# isnake 
+# isnake
 
 - init
+
+## Author
 
 **Lovansh Gaur**
